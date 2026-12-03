@@ -38,7 +38,7 @@ public class Article implements Searchable {
     @JsonIgnore
     @Override
     public String getSearchTerm() {
-        return getTitle() + " " + getContent();
+        return title + " " + content;
     }
 
 }
